@@ -1,0 +1,5 @@
+=== BUDGET SUMMARY ===
+Budget Limit:    £3000.00
+Total Expenses:  £1170.70
+Average Expense: £234.14
+Status:          WITHIN BUDGET (£1829.30 left)
